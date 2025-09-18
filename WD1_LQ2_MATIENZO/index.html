@@ -1,0 +1,241 @@
+DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>News Feed</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/script.js"></script>
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-left">Tambay LIBOGS</div>
+    <nav class="nav-center">
+      <a href="#">Home</a>
+      <a href="#">Chats</a>
+      <a href="#">Marketplace</a>
+    </nav>
+    <div class="nav-right">
+      <button id="settingsBtn">⚙️</button>
+      <div id="dropdown" class="dropdown hidden">
+        <a href="#">Profile</a>
+        <a href="#">Log out</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="feed">
+      <div class="card">
+        <div class="card-header">
+          <span>@Dale ugh</span>
+          <button class="follow-btn">Following</button>
+        </div>
+        <p>Kunyari beach boy, pero hanggang kaibigan lang pala,... aray ko</p>
+        <img src="src/044bc451-5a0e-4bb6-b630-acea7e73ad54.jpg" alt="Post Image">
+        <div class="card-footer">
+          <span>❤ 143</span>
+          <span>Comment 38</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <span>@Jetro the gentle dog</span>
+          <button class="follow-btn">Following</button>
+        </div>
+        <p>Seryoso sa picture pero may sakit na nararamdaman....ouch micdrop</p>
+        <img src="src/5617cc53-fb08-4a4f-aabf-06cd424b4424.jpg" alt="Post Image">
+        <div class="card-footer">
+          <span>❤ 129</span>
+          <span>Comment 7</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <span>@josh things</span>
+          <button class="follow-btn">Following</button>
+        </div>
+        <p>pag tumingin ka, akin ka....yieeee haha</p>
+        <img src="src/f1d56796-0ee0-44a7-a66e-723f57981d77.jpg" alt="Post Image">
+        <div class="card-footer">
+          <span>❤ 240</span>
+          <span>Comment 17</span>
+        </div>
+      </div>
+    </section>
+
+    <aside class="sidebar">
+      <div class="profile">
+        <img src="src/d84c2ad0-8232-481f-beb4-e24a109a2ec8.jpg" alt="User Photo">
+        <h3>Jake Matienzo</h3>
+        <p>@jakematienzo</p>
+        <small>Joined Sept,9  2020</small>
+      </div>
+      <h3>Friends</h3>
+      <ul class="friends">
+        <li><img src="src/044bc451-5a0e-4bb6-b630-acea7e73ad54.jpg" alt=""> Dale Batao-ey</li>
+        <li><img src="src/5617cc53-fb08-4a4f-aabf-06cd424b4424.jpg" alt=""> Jetro Galleta</li>
+        <li><img src="src/f1d56796-0ee0-44a7-a66e-723f57981d77.jpg" alt=""> Joshua Elizaga</li>
+        <li><img src="src/1f6d0679-42cd-4224-b064-4e0594b99c40.jpg" alt=""> Steve Lasan</li>
+        <li><img src="src/89565599-ff46-4479-b7d5-aa4502a2de8a.jpg" alt=""> Jake Matienzo</li>
+      </ul>
+    </aside>
+  </main>
+</body>
+<style>
+{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 10px 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.nav-left {
+  font-weight: bold;
+  color: #4f46e5;
+  font-size: 1.2rem;
+}
+
+.nav-center a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #555;
+}
+.nav-center a:hover {
+  color: #4f46e5;
+}
+
+.nav-right {
+  position: relative;
+}
+
+.dropdown {
+  position: absolute;
+  right: 0;
+  top: 35px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+}
+.dropdown a {
+  padding: 8px 12px;
+  text-decoration: none;
+  color: #333;
+}
+.dropdown a:hover {
+  background: #f3f3f3;
+}
+
+.hidden {
+  display: none;
+}
+
+.container {
+  display: flex;
+  max-width: 1100px;
+  margin: 20px auto;
+  gap: 20px;
+}
+
+.feed {
+  width: 80%;
+}
+
+.sidebar {
+  width: 20%;
+  background: white;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  height: fit-content;
+}
+
+.card {
+  background: white;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  margin: 10px 0;
+}
+.card-footer {
+  display: flex;
+  gap: 20px;
+  color: #555;
+  font-size: 0.9rem;
+}
+
+.follow-btn {
+  border: 1px solid #4f46e5;
+  background: white;
+  color: #4f46e5;
+  border-radius: 20px;
+  padding: 2px 12px;
+  cursor: pointer;
+}
+.follow-btn:hover {
+  background: #4f46e5;
+  color: white;
+}
+
+.profile {
+  text-align: center;
+}
+.profile img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.friends {
+  list-style: none;
+  margin-top: 10px;
+}
+.friends li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+}
+.friends img {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+
+.footer {
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9rem;
+  color: #666;
+  margin-top: 20px;
+  border-top: 1px solid #eee;
+}
+</style>
+</html>
